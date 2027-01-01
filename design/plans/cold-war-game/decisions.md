@@ -32,6 +32,11 @@
 - **Decided (Ahmed, 2027-01-01):** society changes because people's expectations rise faster than states can meet them; media and global trade are among the main causes.
 - **Why:** it plays the part that industrialisation and literacy play in Victoria 3.
 
+### The way the Cold War is won shapes what follows
+
+- **Decided (Ahmed, 2027-01-01):** later conflicts grow out of how victory was achieved and by whom.
+- **Why:** the world after the Cold War resembles real history in its causes, without being scripted.
+
 ### Covert operations run through many channels
 
 - **Decided (Ahmed, 2027-01-01):** clandestine work uses many services and avenues, such as companies, unions, churches, media and exiles.

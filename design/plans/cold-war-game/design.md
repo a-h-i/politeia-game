@@ -115,6 +115,21 @@ An operation goes from one of the sponsor's channels to a group in the target co
 
 Channels differ in reach, deniability and control. Most are themselves groups with demands, so using one puts the sponsor in its debt.
 
+## How the Cold War ends, and what it leaves
+
+No date or outcome is fixed: either bloc may win, a third may rise, the rivalry may fade, or it may go on. **The next era's problems come from how the contest was won and by whom.** Every method leaves something on the map:
+
+| Won mainly by | Leaves behind |
+|---|---|
+| Arming proxies | militias without a patron, cheap weapons, veterans with a cause |
+| Coups and client rulers | dictators nobody protects any more, and peoples who remember who installed them |
+| Debt and economic pressure | a humiliated loser, its industry sold cheaply, and a wish for revenge |
+| An arms race | loose warheads, unemployed scientists, and an arms industry that needs an enemy |
+| Ideas and open media | millions who were promised a better life, and now expect it from the winner |
+| Negotiation and reform | a calmer world, with old rulers who feel betrayed |
+
+Who wins matters as much: the winner's own groups lose the enemy that justified them, its allies lose their reason to obey, and its ideology has nobody left to blame.
+
 ## Colonies
 
 A colony is a playable country whose strongest key of power is foreign. Independence means breaking that key by negotiation, unrest or war, under the same rules as coups and client governments.
