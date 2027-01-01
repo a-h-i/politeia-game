@@ -21,6 +21,17 @@
 - **Why:** losing power starts a new chapter and doesn't end someone's evening.
 - **Rejected:** playing the regime, which is out of the game once overthrown.
 
+### Colonies are playable from the start
+
+- **Decided (Ahmed, 2027-01-01):** colonies can be played from 1946.
+- **Why:** decolonisation is one of the era's main stories, and the third world is where many players want to be.
+- **Rejected:** playable only once independent, and a start around 1955; both leave out the struggle for independence.
+
+### Covert operations run through many channels
+
+- **Decided (Ahmed, 2027-01-01):** clandestine work uses many services and avenues, such as companies, unions, churches, media and exiles.
+- **Rejected:** making it depend on the security service alone.
+
 ## Project
 
 ### The name: Politeia: Permanent Interests
