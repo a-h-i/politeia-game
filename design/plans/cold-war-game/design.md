@@ -2,7 +2,7 @@
 
 Status: draft
 
-The first version's core loop and how its systems fit together. What is wanted and why is in the [outline](outline.md).
+The core loop and how the systems fit together, for the whole game and not only its first version. What is wanted and why is in the [outline](outline.md).
 
 ## Core loop
 
@@ -70,10 +70,34 @@ Keys of power is the hub: every other system reaches the player's government thr
 
 The era's driving idea: **people's expectations rise faster than states can meet them.** Cities, schooling, radio and television show people how others live and who governs them. They come to expect prosperity, a say and dignity, and the blocs sell rival ways of getting there.
 
-- **Slow drivers, caused by play:** the first version has three, which are city growth, schooling and broadcasting.
+- **Slow drivers, caused by play:** city growth, schooling, media and trade.
 - **They change who matters.** Landowners and colonial administrations fade; students, unions, the urban middle class and the press rise.
 - **Success creates its own opposition.** A dam brings power, factories and cities, and then a generation of students with demands of their own.
 - **Ideologies are answers that groups adopt,** not a setting the player picks. Nationalism, communism, liberal democracy and religious politics spread through the same channels as everything else, and change what a group demands.
+
+### Media
+
+Each age of media changes who controls the gap between what is true and what people believe.
+
+| Age | What it changes |
+|---|---|
+| Radio | the state's own voice, and a neighbour's, reach people who can't read |
+| Television | a few channels give a country one shared picture, and war arrives in the living room |
+| 24-hour news | a government has hours to respond, and attention goes to whatever makes the best show |
+| Internet | everyone publishes, each group believes its own version, and meddling from abroad is cheap |
+
+- **Attention is scarce.** A massacre nobody films may cost nothing; one photograph can end a war's support.
+- **Letting cameras in is a choice.** Access buys trust while things go well, and shows everyone when they don't.
+- **Media owners are a group with demands.** Where they live from audiences, they reward conflict and punish dull compromise.
+
+### Global trade
+
+- **Trade brings prosperity and dependence together.** Every cheap import is also someone's hold over you: oil, grain, gas, chips, credit.
+- **It moves the winners.** Cheap goods meet expectations, while the factory towns that made them lose work and turn angry.
+
+### Open or closed
+
+Each country chooses how far to open to goods, money and information, separately for each. Openness brings growth, ideas and foreign leverage; closure brings control, shortages and stagnation.
 
 ## Covert operations
 

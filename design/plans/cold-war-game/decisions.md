@@ -27,6 +27,11 @@
 - **Why:** decolonisation is one of the era's main stories, and the third world is where many players want to be.
 - **Rejected:** playable only once independent, and a start around 1955; both leave out the struggle for independence.
 
+### Rising expectations drive the era
+
+- **Decided (Ahmed, 2027-01-01):** society changes because people's expectations rise faster than states can meet them; media and global trade are among the main causes.
+- **Why:** it plays the part that industrialisation and literacy play in Victoria 3.
+
 ### Covert operations run through many channels
 
 - **Decided (Ahmed, 2027-01-01):** clandestine work uses many services and avenues, such as companies, unions, churches, media and exiles.
