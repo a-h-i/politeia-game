@@ -23,6 +23,12 @@
 
 ## Project
 
+### The name: Politeia: Permanent Interests
+
+- **Decided (Ahmed, 2027-01-01):** the game is *Politeia: Permanent Interests*, in the repository `politeia-game`.
+- **Why:** *politeia* is who holds power and how a society is ordered; the subtitle says how countries treat each other, and keeps the game apart from others named Politeia.
+- **Rejected:** *Politeia* alone, which sounds ancient and is the name of a board game and of Decred's governance platform.
+
 ### GPLv3
 
 - **Decided (Ahmed, 2027-01-01):** the repository is open source under GPLv3.
